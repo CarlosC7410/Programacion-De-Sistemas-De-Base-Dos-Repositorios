@@ -1,5 +1,3 @@
-Generacion de Codigo Intermedio/README.md
-
 # Generación de Código Intermedio
 
 Práctica de Programación de Sistemas de Base Dos.
